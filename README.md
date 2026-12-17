@@ -39,7 +39,7 @@ Tenho interesse em transformar dados em informações estratégicas, utilizando 
 
 **Tecnologias:** Python, Pandas, NumPy, Matplotlib, Seaborn e Scikit-Learn.
 
-🔗 [Acessar projeto](https://github.com/douglasdevtech/Consumo_Energia.github.io)
+🔗 [Acessar projeto](https://github.com/douglasdevtech/Consumo_Energia)
 
 ---
 
@@ -56,7 +56,7 @@ Tenho interesse em transformar dados em informações estratégicas, utilizando 
 
 **Tecnologias:** Python, Pandas, NumPy e Scikit-Learn.
 
-🔗 [Acessar projeto](INSERIR_LINK_DO_REPOSITORIO)
+🔗 [Acessar projeto](https://github.com/douglasdevtech/Detec-o-de-Fraudes)
 
 ---
 
