@@ -62,9 +62,9 @@ Tenho interesse em transformar dados em informações estratégicas, utilizando 
 
 ## 📈 Estatísticas do GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=douglasdevtech&show_icons=true&theme=dark&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=douglasdevtech&show_icons=true&theme=dark&include_all_commits=true&cache_seconds=86400)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=douglasdevtech&layout=compact&theme=dark)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=douglasdevtech&layout=compact&theme=dark&cache_seconds=86400)
 
 ---
 
