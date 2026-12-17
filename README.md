@@ -1,6 +1,12 @@
 
 # 👋 Olá! Seja bem-vindo ao meu GitHub!
 
+<p align="center">
+  <img src="Douglas Santos_ Tecnologia e Dados.png" width="100%" alt="Douglas Santos - Data Science"/>
+</p>
+
+---
+
 ## 👨‍💻 Sobre mim
 
 Olá! Meu nome é **Douglas Santos**, sou estudante de Ciência de Dados e estou em constante desenvolvimento na área de tecnologia e análise de dados.
